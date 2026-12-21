@@ -1,5 +1,7 @@
 # Doubling and Jamming Numerics
 
+The paper: [paper_main.pdf](paper_main.pdf)
+
 This repository contains the companion notebook and a standalone Python script for the numerical
 experiments in the paper.
 
