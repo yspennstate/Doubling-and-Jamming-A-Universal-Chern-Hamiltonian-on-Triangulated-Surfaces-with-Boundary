@@ -1,5 +1,7 @@
 # Doubling and Jamming Numerics
 
+Zenodo: [doi:10.5281/zenodo.23329819](https://doi.org/10.5281/zenodo.23329819) (all versions).
+
 The paper: [paper_main.pdf](paper_main.pdf)
 
 This repository contains the companion notebook and a standalone Python script for the numerical
